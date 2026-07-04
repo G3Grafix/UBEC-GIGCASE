@@ -1,0 +1,7 @@
+.claude/
+.codex/
+.agents/
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
