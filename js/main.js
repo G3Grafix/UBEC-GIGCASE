@@ -22,6 +22,7 @@ fetch('/components/navbar.html')
       navEl.classList.remove('is-open');
       navToggle.setAttribute('aria-expanded', 'false');
       navToggleIcon.className = 'fa-solid fa-bars';
+      document.body.classList.remove('nav-open-lock');
     }
 
     navLinks.forEach((link) => {
@@ -36,6 +37,7 @@ fetch('/components/navbar.html')
       const isOpen = navEl.classList.toggle('is-open');
       navToggle.setAttribute('aria-expanded', String(isOpen));
       navToggleIcon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+      document.body.classList.toggle('nav-open-lock', isOpen);
     });
   });
 
